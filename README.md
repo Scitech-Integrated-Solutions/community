@@ -146,8 +146,7 @@ https://www.contributor-covenant.org/translations.
 [Mozilla CoC]: https://github.com/mozilla/diversity
 
 ## Contact
-- **Conduct:** [conduct@scitechsolutions.io]
-- **General support:** [support@scitechsolutions.io]
-- **Security:** [security@scitechsolutions.io]
+- **General support:** [support@scitechsolutions.ai]
+- **Security:** [security@scitechsolutions.ai]
 
 *— Science & Technology Integrated Solutions*
